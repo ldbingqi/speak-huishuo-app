@@ -1,0 +1,7 @@
+{
+  "name": "Smart Speak English",
+  "description": "An AI-powered English learning application providing immersive scenario dialogues, vocabulary mastery, phonetics training, and personalized learning analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
