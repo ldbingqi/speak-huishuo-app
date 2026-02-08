@@ -1,0 +1,81 @@
+[2026-02-08 11:57:27] [PID:44628][TID:7708] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 11:57:27] [PID:44628][TID:7708] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 11:57:27] [PID:44628][TID:7708] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 11:57:27] [PID:44628][TID:7708] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 11:57:27] [PID:44628][TID:7708] [信息] 配置加载成功。
+[2026-02-08 11:57:27] [PID:44628][TID:7708] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 11:57:28] [PID:8524][TID:41492] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 11:57:28] [PID:8524][TID:41492] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 11:57:28] [PID:8524][TID:41492] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 11:57:28] [PID:8524][TID:41492] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 11:57:28] [PID:8524][TID:41492] [信息] 配置加载成功。
+[2026-02-08 11:57:28] [PID:8524][TID:41492] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 11:57:28] [PID:32836][TID:47196] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 11:57:28] [PID:32836][TID:47196] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 11:57:28] [PID:32836][TID:47196] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 11:57:28] [PID:32836][TID:47196] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 11:57:28] [PID:32836][TID:47196] [信息] 配置加载成功。
+[2026-02-08 11:57:28] [PID:32836][TID:47196] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 13:59:24] [PID:12488][TID:16020] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 13:59:24] [PID:12488][TID:16020] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 13:59:24] [PID:12488][TID:16020] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 13:59:24] [PID:12488][TID:16020] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 13:59:24] [PID:12488][TID:16020] [信息] 配置加载成功。
+[2026-02-08 13:59:24] [PID:12488][TID:16020] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 13:59:25] [PID:45156][TID:8364] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 13:59:25] [PID:45156][TID:8364] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 13:59:25] [PID:45156][TID:8364] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 13:59:25] [PID:45156][TID:8364] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 13:59:25] [PID:45156][TID:8364] [信息] 配置加载成功。
+[2026-02-08 13:59:25] [PID:45156][TID:8364] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 13:59:25] [PID:20436][TID:32168] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 13:59:25] [PID:20436][TID:32168] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 13:59:25] [PID:20436][TID:32168] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 13:59:25] [PID:20436][TID:32168] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 13:59:25] [PID:20436][TID:32168] [信息] 配置加载成功。
+[2026-02-08 13:59:25] [PID:20436][TID:32168] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 13:59:25] [PID:32124][TID:30656] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 13:59:25] [PID:32124][TID:30656] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 13:59:25] [PID:32124][TID:30656] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 13:59:25] [PID:32124][TID:30656] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 13:59:25] [PID:32124][TID:30656] [信息] 配置加载成功。
+[2026-02-08 13:59:25] [PID:32124][TID:30656] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 13:59:25] [PID:13224][TID:26960] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 13:59:25] [PID:13224][TID:26960] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 13:59:25] [PID:13224][TID:26960] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 13:59:25] [PID:13224][TID:26960] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 13:59:25] [PID:13224][TID:26960] [信息] 配置加载成功。
+[2026-02-08 13:59:25] [PID:13224][TID:26960] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 13:59:25] [PID:26724][TID:32736] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 13:59:25] [PID:26724][TID:32736] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 13:59:25] [PID:26724][TID:32736] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 13:59:25] [PID:26724][TID:32736] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 13:59:25] [PID:26724][TID:32736] [信息] 配置加载成功。
+[2026-02-08 13:59:25] [PID:26724][TID:32736] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 13:59:25] [PID:24344][TID:32172] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 13:59:25] [PID:24344][TID:32172] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 13:59:25] [PID:24344][TID:32172] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 13:59:25] [PID:24344][TID:32172] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 13:59:25] [PID:24344][TID:32172] [信息] 配置加载成功。
+[2026-02-08 13:59:25] [PID:24344][TID:32172] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 13:59:30] [PID:24344][TID:14972] [信息] Antigravity-Proxy DLL 已卸载
+[2026-02-08 17:03:05] [PID:37776][TID:51860] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 17:03:05] [PID:37776][TID:51860] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 17:03:05] [PID:37776][TID:51860] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 17:03:05] [PID:37776][TID:51860] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 17:03:05] [PID:37776][TID:51860] [信息] 配置加载成功。
+[2026-02-08 17:03:05] [PID:37776][TID:51860] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 17:03:10] [PID:54156][TID:38212] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 17:03:10] [PID:54156][TID:38212] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 17:03:10] [PID:54156][TID:38212] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 17:03:10] [PID:54156][TID:38212] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 17:03:10] [PID:54156][TID:38212] [信息] 配置加载成功。
+[2026-02-08 17:03:10] [PID:54156][TID:38212] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 17:03:10] [PID:33688][TID:30352] [信息] Antigravity-Proxy DLL 已加载 (模拟 version.dll)
+[2026-02-08 17:03:10] [PID:33688][TID:30352] [信息] 使用配置文件路径: C:\Users\Administrator\AppData\Local\Programs\Antigravity\config.json
+[2026-02-08 17:03:10] [PID:33688][TID:30352] [信息] 已加载目标进程列表, 共 2 项
+[2026-02-08 17:03:10] [PID:33688][TID:30352] [信息] 配置: proxy=127.0.0.1:10808 type=socks5, fake_ip=true, child_injection=true, traffic_logging=false
+[2026-02-08 17:03:10] [PID:33688][TID:30352] [信息] 配置加载成功。
+[2026-02-08 17:03:10] [PID:33688][TID:30352] [信息] 所有 API Hook 安装成功 (Phase 1-3)
+[2026-02-08 21:26:38] [PID:33688][TID:53432] [信息] Antigravity-Proxy DLL 已卸载
+[2026-02-08 21:26:38] [PID:54156][TID:47996] [信息] Antigravity-Proxy DLL 已卸载

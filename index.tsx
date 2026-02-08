@@ -88,7 +88,58 @@ const initializeApp = () => {
     `;
   }
 };
+// ... existing code ...
+const initializeApp = () => {
+  const container = document.getElementById('root');
 
+  if (!container) {
+    console.error('❌ 找不到 ID 为 "root" 的 DOM 元素');
+    // 创建一个备用的 root 元素
+    const backupContainer = document.createElement('div');
+    backupContainer.id = 'root';
+    backupContainer.style.minHeight = '100vh';
+    backupContainer.style.display = 'flex';
+    backupContainer.style.alignItems = 'center';
+    backupContainer.style.justifyContent = 'center';
+    backupContainer.style.backgroundColor = '#f6f8f6';
+    document.body.appendChild(backupContainer);
+    backupContainer.innerHTML = `
+      <div style="text-align: center; padding: 2rem; background: white; border-radius: 0.5rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);">
+        <h1 style="font-size: 1.5rem; font-weight: bold; color: #ef4444; margin-bottom: 1rem;">DOM 元素未找到</h1>
+        <p style="color: #6b7280; margin-bottom: 1rem;">无法找到根容器元素，请检查 HTML 结构。</p>
+        <button onclick="window.location.reload()" style="padding: 0.5rem 1rem; background-color: #3b82f6; color: white; border-radius: 0.25rem; cursor: pointer;">刷新页面</button>
+      </div>
+    `;
+    return;
+  }
+
+  try {
+    const root = createRoot(container);
+    root.render(
+      <React.StrictMode>
+        <ErrorBoundary>
+          <App />
+        </ErrorBoundary>
+      </React.StrictMode>
+    );
+  } catch (error) {
+    console.error('❌ React 应用渲染失败:', error);
+    container.innerHTML = `
+      <div style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background-color: #f3f4f6; padding: 1rem;">
+        <div style="max-width: 24rem; width: 100%; background: white; padding: 1.5rem; border-radius: 0.5rem; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); text-align: center;">
+          <h1 style="font-size: 1.25rem; font-weight: 700; color: #dc2626; margin-bottom: 1rem;">渲染错误</h1>
+          <p style="color: #374151; margin-bottom: 1rem;">应用程序无法启动。请检查控制台了解详细信息。</p>
+          <details style="text-align: left; margin: 1rem 0;">
+            <summary style="cursor: pointer; color: #6b7280;">错误详情</summary>
+            <pre style="margin-top: 0.5rem; padding: 0.5rem; background: #f9fafb; border-radius: 0.25rem; font-size: 0.875rem; overflow-x: auto;">${error instanceof Error ? error.toString() : '未知错误'}</pre>
+          </details>
+          <button onclick="window.location.reload()" style="padding: 0.5rem 1rem; background-color: #3b82f6; color: white; border-radius: 0.25rem; cursor: pointer;">刷新页面</button>
+        </div>
+      </div>
+    `;
+  }
+};
+// ... existing code ...
 // 等待 DOM 加载完成后再初始化应用
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initializeApp);

@@ -253,4 +253,116 @@ const App: React.FC = () => (
   </HashRouter>
 );
 
-export default App;
+export default App;// ... existing code ...
+const AppContent: React.FC = () => {
+  const [stats, setStats] = useState<LearningStats>({
+    totalPoints: 0,
+    streak: 0,
+    learningTimeMinutes: 0,
+    wordsMastered: 0
+  });
+
+  const [isDarkMode, setIsDarkMode] = useState(() => {
+    return localStorage.getItem('theme') === 'dark';
+  });
+
+  const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  // 添加错误处理
+  const handleError = (err: any) => {
+    console.error('App Error:', err);
+    setError(err.message || '未知错误');
+  };
+
+  // ... existing code ...
+
+  useEffect(() => {
+    const initApp = async () => {
+      try {
+        // 🔐 检查超级管理员模式
+        const isSuperAdmin = localStorage.getItem('super_admin') === 'true';
+        const isLogged = localStorage.getItem('logged') === 'true';
+
+        const publicPaths = ['/onboarding', '/login', '/login-password', '/user-agreement', '/privacy-policy', '/about'];
+
+        // 超级管理员模式：跳过 Supabase 认证
+        if (isSuperAdmin && isLogged) {
+          // 使用模拟数据
+          setStats({
+            totalPoints: 9999,
+            streak: 99,
+            learningTimeMinutes: 999,
+            wordsMastered: 999
+          });
+          setIsLoading(false);
+          return;
+        }
+
+        // 普通用户模式：检查 Supabase 认证
+        const { data: { session } } = await supabase.auth.getSession();
+
+        if (!session && !publicPaths.includes(location.pathname)) {
+          // Check if onboarded locally (for UX only)
+          const onboarded = localStorage.getItem('onboarded');
+          if (!onboarded && location.pathname !== '/onboarding') {
+            navigate('/onboarding');
+          } else {
+            navigate('/login');
+          }
+        } else if (session) {
+          // Load stats
+          const loadedStats = await statsService.getStats();
+          setStats(loadedStats);
+          // Sync word data if needed (optional)
+          await wordbookService.syncInitialDataIfNeeded();
+        }
+        setIsLoading(false);
+      } catch (err) {
+        handleError(err);
+        setIsLoading(false);
+      }
+    };
+
+    initApp();
+
+    const { data: authListener } = supabase.auth.onAuthStateChange(async (event, session) => {
+      try {
+        if (session) {
+          const loadedStats = await statsService.getStats();
+          setStats(loadedStats);
+        } else {
+          // Clear sensitive state on logout if needed
+        }
+      } catch (err) {
+        handleError(err);
+      }
+    });
+
+    return () => {
+      authListener.subscription.unsubscribe();
+    };
+  }, [location.pathname, navigate]);
+
+  // ... existing code ...
+
+  if (error) {
+    return (
+      <div className="min-h-screen w-full flex items-center justify-center p-4">
+        <div className="w-[375px] h-[812px] flex flex-col items-center justify-center p-6 bg-red-50 rounded-lg">
+          <h2 className="text-xl font-bold text-red-600 mb-4">应用错误</h2>
+          <p className="text-red-800 mb-4">{error}</p>
+          <button
+            onClick={() => window.location.reload()}
+            className="px-4 py-2 bg-red-500 text-white rounded hover:bg-red-600"
+          >
+            重新加载
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  // ... existing code ...
+};
+// ... existing code ...
